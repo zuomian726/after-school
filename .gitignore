@@ -22,3 +22,6 @@ settings.cfg
 **/saves/
 **/save*.json
 **/qa_maplewood*
+Maplewood.json
+maplewood_*.json
+Maplewood-*.json

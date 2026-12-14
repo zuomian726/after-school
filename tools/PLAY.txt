@@ -1,0 +1,15 @@
+放学以后 · After School 1.4.0
+简体中文 / English
+
+解压整个文件夹。需要 Python 3.8 或更高版本和支持 WebGL 2 的浏览器。
+在解压目录打开终端，运行 python3 play.py（Windows 可用 py -3 play.py）。
+浏览器会自动打开 http://127.0.0.1:18873/ 。保留终端，结束时按 Ctrl+C。
+只在本机加载游戏，不需要互联网。请不要双击 index.html。
+存档由当前浏览器保管。清理网站数据、切换浏览器或使用隐私窗口前请先导出存档。
+
+Extract the whole folder. Use Python 3.8+ and a WebGL 2 browser.
+Open a terminal here and run python3 play.py (on Windows, py -3 play.py).
+Keep the terminal open. Your browser should open http://127.0.0.1:18873/ .
+The server runs only on this device. No internet connection or key is needed.
+Opening index.html directly will not work. Press Ctrl+C to stop the server.
+Export your save before switching browsers, clearing site data or leaving a private session.
