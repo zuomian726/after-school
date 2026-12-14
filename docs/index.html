@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#252337">
+<title>放学以后 · After School — 枫木高中</title>
+<meta name="description" content="回到枫木镇，读四年高中。看实机视频，下载《放学以后》离线试玩版。A pixel-art school life sim. Watch gameplay and download the offline demo.">
+<meta property="og:title" content="放学以后 · After School">
+<meta property="og:image" content="https://zuomian726.github.io/after-school/films/gate.png">
+<style>
+:root{--ink:#282238;--paper:#fff7e2;--red:#a83240;--honey:#ffc85b;--border:3px solid var(--ink);--mono:"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background-color:var(--paper);background-image:linear-gradient(#a675470e 1px,transparent 1px),linear-gradient(90deg,#a675470e 1px,transparent 1px);background-size:24px 24px;font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+button,a{color:inherit;font:inherit;cursor:pointer;text-decoration:none}button{background:none;border:none;padding:0}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:4px solid #148da1;outline-offset:4px}
+a:hover{text-decoration:underline;text-underline-offset:.3em}img,video{display:block;width:100%}
+h1,h2,p,figure{margin:0}h2{font-size:clamp(28px,3vw,45px);line-height:1.2;letter-spacing:-.04em}
+.wrap{width:min(1280px,90%);margin:auto}
+.flex{display:flex;align-items:center;gap:20px;justify-content:space-between}
+header{background:var(--paper);border-bottom:var(--border);font-weight:800}
+header .wrap{min-height:76px}
+.brand{font:900 17px/1 var(--mono);letter-spacing:1px;display:flex;align-items:center;gap:12px}
+.brand svg{width:43px;height:43px}
+nav{display:flex;gap:clamp(16px,3vw,44px);align-items:center}
+#lang{font:bold 14px var(--mono);padding:10px 14px;border:2px solid;border-radius:4px}
+#lang:hover{background:var(--honey)}
+.hero{display:grid;grid-template-columns:39% 1fr;align-items:center;gap:4%;padding-block:clamp(42px,5vw,84px)}
+.eyebrow,.num{font:800 14px/1.4 var(--mono);letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:13px}
+.eyebrow:before{content:"";display:block;background:currentColor;height:10px;width:10px;box-shadow:4px 4px 0 var(--honey)}
+h1{line-height:1.24;color:var(--red);font-size:clamp(60px,7.6vw,110px);font-weight:1000;letter-spacing:-.055em;text-shadow:3px 4px 0 var(--honey)}
+h1 span{display:block;font:1000 clamp(25px,3.2vw,48px)/1.15 Georgia,serif;letter-spacing:-.04em;color:var(--ink);text-shadow:none}
+.lead{max-width:31em;font-size:clamp(16px,1.35vw,19px);line-height:1.85;margin:24px 0 28px;font-weight:550}
+.actions{display:flex;gap:16px;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;gap:10px;font-weight:850;border:var(--border);border-radius:6px;box-shadow:0 5px var(--ink);padding:12px clamp(14px,1.4vw,25px);background:var(--paper);line-height:1.35}
+.cta:first-child{background:var(--honey)}
+.cta:hover,.download:hover{text-decoration:none;transform:translateY(-3px)}
+.cta:active,.download:active{transform:translateY(3px);box-shadow:none}
+.cover{position:relative;background:var(--paper);border:var(--border);padding:8px;box-shadow:8px 8px 0 var(--ink);transform:rotate(1.25deg)}
+.cover:before,.shot:first-child:before{content:"";position:absolute;z-index:1;left:39%;width:22%;height:25px;top:-12px;transform:rotate(-6deg);background:#ffdc89e8;box-shadow:0 1px #62482833}
+.cover img{aspect-ratio:1.58;object-fit:cover;object-position:center;border:2px solid var(--ink)}
+.route{border-block:var(--border);background:var(--honey)}
+.route .wrap{display:flex;padding:19px 0;gap:18px;justify-content:space-between;align-items:center;font-weight:750}
+.route b{font:900 17px/1 var(--mono);margin-right:10px}
+.route i{flex:1;border-top:3px dashed #9e551e}
+section:not(.hero){padding-block:clamp(48px,6vw,84px)}
+#films,footer{background:var(--ink);color:var(--paper)}
+#films .eyebrow{color:var(--honey)}#films .eyebrow:before{box-shadow:4px 4px #b63b4e}
+.theater{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(270px,1fr);gap:clamp(20px,3vw,48px);margin-top:32px}
+video{aspect-ratio:16/9;object-fit:contain;background:#110e1d;border:2px solid #95809a;border-radius:7px}
+#playing{font-weight:800;font-size:19px}.playerbar{margin-top:16px}.playerbar a{color:var(--honey);font:700 15px var(--mono);white-space:nowrap}
+#playlist{display:grid;gap:6px}
+#playlist button{padding:7px 12px;text-align:left;display:flex;gap:16px;align-items:center;border-radius:4px;border-bottom:1px solid #ffffff22;font-weight:700}
+#playlist button:hover{background:#ffffff13}
+#playlist button[aria-pressed=true]{background:var(--honey);color:var(--ink)}
+#playlist .num{color:inherit;font-size:13px;opacity:.82}
+#playlist button[aria-pressed=true]:after{content:"▶";margin-left:auto}
+.album{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px}
+.more{font-weight:800;color:var(--red);border-bottom:2px solid}
+.shot{position:relative;display:block;text-align:left;border:2px solid var(--ink);background:#fffdf3;padding:8px;box-shadow:4px 5px 0 #282238;transition:transform .18s}
+.shot:hover{transform:translateY(-4px) rotate(-1deg)}
+.shot img{aspect-ratio:16/9;object-fit:cover}
+.shot span{display:flex;justify-content:space-between;padding:10px 5px 4px;font-weight:750}.shot span:after{content:"↗";color:var(--red)}
+dialog{padding:0;border:0;border-radius:6px;width:min(95vw,150vh);max-width:none;background:var(--ink);color:white}
+dialog::backdrop{background:#100c20ed}dialog img{object-fit:contain;max-height:78vh}dialog button{font-weight:bold;padding:9px 15px;min-width:48px;font-size:20px}dialog button:hover{color:var(--honey)}dialog .flex{gap:2px}
+#downloads{background:#f3e3bc;border-block:var(--border)}
+#downloads p{max-width:65em;margin-top:15px}
+.files{margin:30px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.download{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px;border:var(--border);background:var(--paper);box-shadow:0 4px var(--ink);border-radius:5px;padding:16px 18px}
+.download b{font-size:21px}.download span{grid-row:2;font-weight:600;font-size:14px}.download:after{content:"↓";font:900 28px var(--mono);grid-area:1/2/3/3;color:var(--red)}
+.download:first-child{background:var(--honey)}
+details{border-top:1px solid #ac9675;padding:14px 0}summary{cursor:pointer;font-weight:800}
+footer{padding:24px 0;font-size:14px;font-weight:650}
+@media(max-width:980px){
+.hero{grid-template-columns:42% 1fr;gap:3%}.cover img{aspect-ratio:1.13}
+.route .wrap{gap:8px;font-size:14px}.route b{display:block;margin-bottom:4px}
+.theater{grid-template-columns:1fr}
+#playlist{grid-template-columns:repeat(3,1fr)}
+.album,.files{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+header .wrap{min-height:62px}.brand{font-size:14px;gap:8px}.brand svg{width:35px;height:35px}nav a{display:none}nav a:last-of-type{display:block}nav{gap:12px;font-size:14px}
+.hero{display:flex;flex-direction:column-reverse;gap:34px;align-items:stretch;padding-top:30px}
+.cover{padding:5px;box-shadow:4px 5px var(--ink)}.cover img{aspect-ratio:1.78}
+h1{font-size:clamp(55px,14vw,78px)}h1 span{display:inline-block;font-size:clamp(20px,5vw,28px);margin-left:12px}
+.eyebrow{font-size:12px;margin-bottom:9px}.lead{margin:16px 0 22px;font-size:16px;line-height:1.75}
+.route i{display:none}.route .wrap{flex-wrap:wrap;font-size:13px}.route b{font-size:15px}
+#playlist{grid-template-columns:repeat(2,minmax(0,1fr))}#playlist button{gap:8px;padding:10px;font-size:14px;line-height:1.35}
+#playlist button[aria-pressed=true]:after{display:none}
+.album{gap:16px}.shot{padding:4px;box-shadow:3px 3px 0 var(--ink);font-size:14px}
+.shot:first-child:before{height:16px;width:40%;left:30%;top:-7px}
+.files{gap:14px}.download{padding:12px}.download b{font-size:17px}.download:after{font-size:20px}
+#album .flex{align-items:flex-start;flex-direction:column;gap:14px}.more{font-size:15px}
+footer .flex{flex-wrap:wrap;gap:10px}
+}
+@media(max-width:490px){
+.files{grid-template-columns:1fr}.cta{padding:12px;font-size:15px}.actions{gap:12px}
+.brand{font-size:12px}.brand svg{width:30px}.route span{width:45%}.route .wrap{gap:16px}#lang{padding:8px}
+.shot span{font-size:13px;padding:6px 2px}.shot span:after{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap flex">
+<a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#282238" d="M1 1h3v2h2v2h6V3h2V1h3v10h1v2h-3v2h-3v2H6v-2H3v-2H0v-2h1z"/><path fill="#df6631" d="M2 3h1v2h2v2h8V5h2V3h1v8h-4v2h-2v2H8v-2H6v-2H2z"/><path fill="#fff8e0" d="M1 11h5v2h6v-2h5v1h-3v2h-3v2H7v-2H4v-2H1z"/><path fill="#282238" d="M5 9h2v2H5zm6 0h2v2h-2zm-3 4h2v2H8z"/></svg>MAPLEWOOD</a>
+<nav><a href="#films" data-en="Gameplay">实机演示</a><a href="#album" data-en="Album">相册</a><a href="#downloads" data-en="Downloads">下载试玩</a><button type="button" id="lang" aria-label="Switch to English">EN</button></nav>
+</div></header>
+<main>
+<section class="hero wrap">
+<div>
+<div class="eyebrow">Maplewood High School &nbsp; / &nbsp; v1.4.0</div>
+<h1>放学以后<span lang="en">After School</span></h1>
+<p class="lead" data-en="The bell rings at three. Try out for one of five teams, take a shift at the flower shop, or walk home with a friend. Four years in a pixel-art town. Who will you save a seat for?">下午三点，放学铃响了。去五个球类社团试试身手，去花店打个短工，或和同桌一起走回家。四年的像素校园生活，你想和谁坐同一班校车？</p>
+<div class="actions"><a class="cta" href="#downloads">↓ <span data-en="Get the demo">下载试玩</span></a><a class="cta" href="#films">▶ <span data-en="Watch gameplay">看实机演示</span></a></div>
+</div>
+<figure class="cover"><img width="1672" height="941" style="height:auto" fetchpriority="high" src="films/gate.png" alt="枫木高中校门 · Maplewood High School"></figure>
+</section>
+<div class="route"><div class="wrap">
+<span><b>07:00</b><span data-en="Wake up">阁楼醒来</span></span><i></i>
+<span><b>08:15</b><span data-en="First class">第一节课</span></span><i></i>
+<span><b>15:00</b><span data-en="Club practice">社团训练</span></span><i></i>
+<span><b>18:10</b><span data-en="Walk home">散步回家</span></span>
+</div></div>
+<section id="films"><div class="wrap">
+<div class="eyebrow">01 &nbsp; / &nbsp; Gameplay</div>
+<h2 data-en="Nine glimpses of Maplewood">枫木镇的九段日常</h2>
+<div class="theater">
+<div>
+<video id="screen" aria-label="实机演示" controls playsinline preload="none" poster="films/poster.jpg" src="films/After-School-gameplay.mp4"></video>
+<div class="playerbar flex"><span id="playing" aria-live="polite"></span><a id="mp4" href="films/After-School-gameplay.mp4" download>MP4 ↓</a></div>
+</div>
+<div id="playlist"></div>
+</div></div></section>
+<section id="album" class="wrap">
+<div class="eyebrow">02 &nbsp; / &nbsp; Yearbook</div>
+<div class="flex"><h2 data-en="The photos we kept">夹在纪念册里的照片</h2><a class="more" href="https://github.com/zuomian726/after-school/tree/main/docs/gallery" data-en="Full album on GitHub ↗">在 GitHub 查看完整相册 ↗</a></div>
+<div class="album"></div>
+</section>
+<section id="downloads"><div class="wrap">
+<div class="eyebrow">03 &nbsp; / &nbsp; Downloads &nbsp; · &nbsp; v1.4.0</div>
+<h2 data-en="Your first day starts here">新学期，今天报到</h2>
+<p data-en="All editions start offline. No account or API key is needed. Choose Offline for local play only, or Standard if you want the option to connect your own AI provider.">所有版本默认离线游玩，无需账号或密钥。只想在本机玩就选纯离线版。想用自己的 API Key 与角色聊天，请选标准版。</p>
+<div class="files">
+<a class="download" href="https://github.com/zuomian726/after-school/releases/download/v1.4.0/After-School-1.4.0-Android-Offline.apk"><b>Android</b><span data-en="Offline · APK">纯离线版 · APK</span></a>
+<a class="download" href="https://github.com/zuomian726/after-school/releases/download/v1.4.0/After-School-1.4.0-Android-Standard.apk"><b>Android</b><span data-en="Standard · APK">标准版 · APK</span></a>
+<a class="download" href="https://github.com/zuomian726/after-school/releases/download/v1.4.0/After-School-1.4.0-Windows-x64.zip"><b>Windows x64</b><span data-en="Standard · ZIP">标准版 · ZIP</span></a>
+<a class="download" href="https://github.com/zuomian726/after-school/releases/download/v1.4.0/After-School-1.4.0-macOS.zip"><b>macOS</b><span data-en="Standard · ZIP">标准版 · ZIP</span></a>
+<a class="download" href="https://github.com/zuomian726/after-school/releases/download/v1.4.0/After-School-1.4.0-Linux-x64.zip"><b>Linux x64</b><span data-en="Standard · ZIP">标准版 · ZIP</span></a>
+<a class="download" href="https://github.com/zuomian726/after-school/releases/download/v1.4.0/After-School-1.4.0-Web-Offline.zip"><b>Web</b><span data-en="Offline · ZIP · Python 3.8+">纯离线版 · ZIP · Python 3.8+</span></a>
+</div>
+<p data-en="The Mac build is ad hoc signed and not notarized by Apple. The Web edition runs locally with Python 3.8 or later. Extract it and follow the bundled instructions instead of opening the HTML file directly.">Mac 版仅做了本机签名，未经 Apple 公证。网页版需要 Python 3.8 或以上版本，解压后请按包内说明启动本地服务，直接双击 HTML 无法运行。</p>
+<details><summary data-en="Using your own API key in Standard">标准版如何使用自己的 API Key？</summary>
+<p data-en="Open Settings → AI mode. Enter a trusted HTTPS base URL compatible with OpenAI Chat Completions, a model and a key. Select Enable for this session. This sends your key, current message, character status and daily plans to that provider. Fees may apply. Avoid private details. Local play takes over on failure. Switch to local mode or quit to clear the key.">打开「设置 → AI 模式」，填写可信的 OpenAI Chat Completions 兼容服务地址（HTTPS）、模型和密钥，点「仅本次启用」。服务商会收到密钥、本次消息、角色状态和每日行程摘要，可能收费。请勿输入隐私。请求失败时会自动使用本地内容，切回本地模式或退出游戏即清除密钥。</p></details>
+</div></section>
+</main>
+<footer><div class="wrap flex"><a href="#top">↑ &nbsp; After School &nbsp; / &nbsp; watson</a><a href="https://github.com/zuomian726/after-school">GitHub ↗</a><a href="https://github.com/zuomian726/after-school/releases/tag/v1.4.0" data-en="Release notes ↗">版本说明 ↗</a></div></footer>
+<dialog id="viewer" aria-labelledby="caption"><img id="large" alt=""><div class="flex"><button id="prev" aria-label="上一张 / Previous">←</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="下一张 / Next">→</button><button id="close" aria-label="关闭 / Close">×</button></div></dialog>
+<script>
+const films=[
+ ['After-School-gameplay','poster','放学以后 · 游戏预告','After School · Trailer'],
+ ['First-Conversation','conversation','和同学第一次聊天','A first conversation'],
+ ['Work-Fashion','work','花店打工，领薪换装','Work & fashion'],
+ ['Town-Home','home','从小镇走回家','Town & home'],
+ ['Campus-Life','campus','校园里的一天','Campus life'],
+ ['Character','character','新生登记与捏脸','Create a student'],
+ ['First-Day','day','开学第一天','The first day'],
+ ['Bus-Town','bus','坐校车逛小镇','Around town by bus'],
+ ['Quiz-Campus','quiz','课堂答题与探索','Quizzes & exploring']
+]
+const scenes=[
+ ['02','搬家前的最后一晚','The night before the move'],
+ ['03','九月的校车','September school bus'],
+ ['14','第一节课','First period'],
+ ['19','篮球训练','Basketball practice'],
+ ['style05','秋日穿搭','Autumn outfits'],
+ ['35','码头钓鱼','Fishing at the pier'],
+ ['37','冬日校园','Snow at school'],
+ ['39','夏天的傍晚','A summer evening'],
+ ['46','毕业典礼','Graduation day']
+]
+const $=s=>document.querySelector(s), player=$('#screen'), viewer=$('#viewer')
+const copy=[...document.querySelectorAll('[data-en]')].map(el=>[el,el.textContent,el.dataset.en])
+let en=Number(new URLSearchParams(location.search).get('lang')==='en'), film=0, photo=0
+const requestedFilm = new URLSearchParams(location.search).get('film')
+const selectedFilm = films.findIndex(f => f[0] === requestedFilm)
+if(selectedFilm>0){
+ film=selectedFilm
+ player.src='films/'+films[film][0]+'.mp4'
+ player.poster='films/'+films[film][1]+'.jpg'
+}
+function updateFilm(){
+ const title=films[film][2+en]
+ $('#playing').textContent=title
+ player.setAttribute('aria-label',title)
+ $('#mp4').href='films/'+films[film][0]+'.mp4'
+ clips.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===film))
+}
+const clips=films.map(([name,poster],i)=>{
+ const btn=document.createElement('button')
+ const num=document.createElement('span')
+ num.className='num'
+ num.textContent='0'+(i+1)
+ btn.append(num,document.createElement('span'))
+ btn.onclick=()=>{
+  if(film!==i){
+   film=i
+   const link=new URL(location.href)
+   link.searchParams.set('film',name)
+   link.hash='films'
+   if(link.protocol==='https:' || link.protocol==='http:')history.replaceState(null,'',link)
+   player.pause()
+   player.poster='films/'+poster+'.jpg'
+   player.src='films/'+name+'.mp4'
+   updateFilm()
+  }
+  if(player.getBoundingClientRect().top<0)player.scrollIntoView({block:'center'})
+  player.play().catch(()=>{})
+ }
+ $('#playlist').append(btn)
+ return btn
+})
+function show(i){
+ photo=(i+scenes.length)%scenes.length
+ const item=scenes[photo]
+ $('#large').src='gallery/stills/'+item[0]+'.png'
+ $('#large').alt=item[1+en]
+ $('#caption').textContent=(photo+1)+' / '+scenes.length+' · '+item[1+en]
+ if(!viewer.open)viewer.showModal()
+}
+const shots=scenes.map(([name],i)=>{
+ const btn=document.createElement('button'),img=new Image()
+ btn.className='shot'
+ img.loading='lazy'
+ img.alt=''
+ img.src='gallery/stills/'+name+'.png'
+ btn.append(img,document.createElement('span'))
+ btn.onclick=()=>show(i)
+ $('.album').append(btn)
+ return btn
+})
+$('#prev').onclick=()=>show(photo-1)
+$('#next').onclick=()=>show(photo+1)
+$('#close').onclick=()=>viewer.close()
+viewer.onkeydown=e=>{
+ if(e.key==='ArrowLeft')show(photo-1)
+ if(e.key==='ArrowRight')show(photo+1)
+}
+function translate(){
+ document.documentElement.lang=en?'en':'zh-Hans'
+ document.title=en?'After School · Maplewood High School':'放学以后 · After School — 枫木高中'
+ $('#lang').textContent=en?'中文':'EN'
+ $('#lang').setAttribute('aria-label',en?'切换到中文':'Switch to English')
+ copy.forEach(row=>row[0].textContent=row[1+en])
+ clips.forEach((btn,i)=>btn.lastChild.textContent=films[i][2+en])
+ shots.forEach((btn,i)=>btn.lastChild.textContent=scenes[i][1+en])
+ updateFilm()
+}
+$('#lang').onclick=()=>{
+ en=1-en
+ const link=new URL(location.href)
+ if(en)link.searchParams.set('lang','en')
+ else link.searchParams.delete('lang')
+ if(link.protocol==='https:' || link.protocol==='http:')history.replaceState(null,'',link)
+ translate()
+}
+translate()
+</script>
+</body>
+</html>
