@@ -1,0 +1,3626 @@
+{
+ "graduation": 1370,
+ "grades": [
+  [
+   "高一",
+   "Freshman"
+  ],
+  [
+   "高二",
+   "Sophomore"
+  ],
+  [
+   "高三",
+   "Junior"
+  ],
+  [
+   "高四",
+   "Senior"
+  ],
+  [
+   "毕业后",
+   "Alumni"
+  ]
+ ],
+ "seasons": [
+  [
+   "秋",
+   "Fall"
+  ],
+  [
+   "冬",
+   "Winter"
+  ],
+  [
+   "春",
+   "Spring"
+  ],
+  [
+   "夏",
+   "Summer"
+  ]
+ ],
+ "skies": [
+  [
+   "晴",
+   "Clear"
+  ],
+  [
+   "阴",
+   "Cloudy"
+  ],
+  [
+   "小雨",
+   "Rain"
+  ],
+  [
+   "雷雨",
+   "Storm"
+  ],
+  [
+   "雾",
+   "Fog"
+  ],
+  [
+   "降雪",
+   "Snow"
+  ]
+ ],
+ "pathways": [
+  [
+   "大学新生",
+   "College"
+  ],
+  [
+   "社区球队",
+   "Town league"
+  ],
+  [
+   "留在枫木镇",
+   "Stay in Maplewood"
+  ]
+ ],
+ "events": [
+  [
+   9,
+   7,
+   17,
+   "开学典礼",
+   "Opening day",
+   "在校门口拍一张照片",
+   "Take a school gate photo",
+   "把校园地图分给新同学",
+   "Hand out maps"
+  ],
+  [
+   9,
+   10,
+   17,
+   "社团招新",
+   "Club fair",
+   "试着转一次篮球",
+   "Spin a basketball",
+   "帮忙画招新海报",
+   "Paint club posters"
+  ],
+  [
+   10,
+   9,
+   18,
+   "返校节",
+   "Homecoming",
+   "为校队打鼓",
+   "Drum for the team",
+   "给校友当向导",
+   "Guide alumni"
+  ],
+  [
+   10,
+   31,
+   26,
+   "万圣节",
+   "Halloween",
+   "参加午夜电影放映",
+   "Watch a spooky film",
+   "交换南瓜糖",
+   "Swap pumpkin candy"
+  ],
+  [
+   11,
+   26,
+   23,
+   "感恩节",
+   "Thanksgiving",
+   "和爸爸翻旧相册",
+   "Browse Dad’s albums",
+   "帮妈妈烤苹果派",
+   "Bake apple pie with Mom"
+  ],
+  [
+   12,
+   18,
+   16,
+   "冬季舞会",
+   "Winter ball",
+   "跳第一支舞",
+   "Open the dance",
+   "挂满纸雪花",
+   "Hang paper snowflakes"
+  ],
+  [
+   12,
+   24,
+   31,
+   "交换礼物",
+   "Gift exchange",
+   "写一张匿名卡片",
+   "Write a secret card",
+   "交换手织围巾",
+   "Exchange scarves"
+  ],
+  [
+   12,
+   25,
+   23,
+   "圣诞节",
+   "Christmas",
+   "和妹妹装饰松树",
+   "Decorate the tree",
+   "为家人准备早餐",
+   "Cook breakfast"
+  ],
+  [
+   1,
+   16,
+   19,
+   "冰雪日",
+   "Snow day",
+   "做一只雪狐狸",
+   "Sculpt a snow fox",
+   "一起拉雪橇",
+   "Pull a sled together"
+  ],
+  [
+   2,
+   14,
+   30,
+   "心意日",
+   "Valentine’s Day",
+   "给自己烤巧克力",
+   "Bake chocolate for yourself",
+   "分享爱心饼干",
+   "Share heart cookies"
+  ],
+  [
+   3,
+   15,
+   12,
+   "春假野餐",
+   "Spring picnic",
+   "收集湖边的石子",
+   "Collect lake stones",
+   "和朋友放风筝",
+   "Fly kites together"
+  ],
+  [
+   4,
+   18,
+   31,
+   "校园音乐节",
+   "Music festival",
+   "试唱原创曲",
+   "Sing an original song",
+   "在后台调音",
+   "Help with sound"
+  ],
+  [
+   5,
+   8,
+   18,
+   "慈善赛",
+   "Charity game",
+   "参加投篮挑战",
+   "Shoot for charity",
+   "义卖柠檬水",
+   "Sell lemonade"
+  ],
+  [
+   5,
+   28,
+   16,
+   "毕业舞会",
+   "Prom",
+   "留下拍立得",
+   "Take a Polaroid",
+   "邀请朋友跳舞",
+   "Dance with friends"
+  ],
+  [
+   6,
+   8,
+   17,
+   "毕业典礼",
+   "Graduation",
+   "在校门前留影",
+   "Pose by the gates",
+   "给毕业生献花",
+   "Give flowers"
+  ],
+  [
+   6,
+   25,
+   12,
+   "湖边派对",
+   "Lake party",
+   "看湖畔烟花",
+   "Watch fireworks",
+   "组建野餐小队",
+   "Host a picnic"
+  ],
+  [
+   7,
+   12,
+   19,
+   "夏日露营",
+   "Campout",
+   "画下夏夜星图",
+   "Sketch the stars",
+   "分享篝火故事",
+   "Tell campfire stories"
+  ],
+  [
+   8,
+   16,
+   10,
+   "体育集训",
+   "Summer training",
+   "练习绕桩",
+   "Run drills",
+   "帮新人计时",
+   "Time the rookies"
+  ]
+ ],
+ "memories": [
+  [
+   "第一年，你把这一天写在新笔记本的扉页。墨水还没干，旁边已经有人签了名。",
+   "In your first year, someone signed the page before the ink on your first entry dried."
+  ],
+  [
+   "去年还在找路的你，今年带着一群新生抄了近道。",
+   "Last year you were lost. This time you showed the new kids a shortcut."
+  ],
+  [
+   "散场后，大家第一次聊起想去的城市。你在纪念册里留了一页空白，等着贴车票。",
+   "Afterwards you talked about faraway cities and saved a page for train tickets."
+  ],
+  [
+   "这是毕业前最后一次了。你们没急着回家，坐在台阶上直到路灯亮起。",
+   "One last time before graduation. You stayed on the steps until the streetlights came on."
+  ],
+  [
+   "熟悉的笑声从背后传来。你回过头，发现大家又站成了当年合照里的样子。",
+   "Familiar laughter behind you. Somehow everyone is standing just like in the old photo."
+  ]
+ ],
+ "attributes": [
+  [
+   "弹跳",
+   "Jump"
+  ],
+  [
+   "反应",
+   "Reflex"
+  ],
+  [
+   "技巧",
+   "Technique"
+  ],
+  [
+   "默契",
+   "Teamwork"
+  ],
+  [
+   "速度",
+   "Speed"
+  ],
+  [
+   "耐力",
+   "Stamina"
+  ],
+  [
+   "力量",
+   "Power"
+  ],
+  [
+   "判断",
+   "Vision"
+  ],
+  [
+   "专注",
+   "Focus"
+  ]
+ ],
+ "teams": [
+  {
+   "coach": [
+    "里德教练",
+    "Coach Reed"
+   ],
+   "players": [
+    1,
+    5,
+    6
+   ],
+   "focus": [
+    0,
+    1,
+    2
+   ],
+   "hint": [
+    "投篮表进金区时出手。越靠近篮筐，空位越大。传球能甩掉防守。",
+    "Shoot when the meter hits gold. Get close and pass to shake your marker."
+   ],
+   "plays": [
+    [
+     "切入上篮",
+     "Drive"
+    ],
+    [
+     "传切配合",
+     "Give & go"
+    ],
+    [
+     "外线投射",
+     "Long range"
+    ]
+   ],
+   "signature": [
+    [
+     "欧洲步",
+     "Euro step"
+    ],
+    [
+     "定点投篮",
+     "Spot shot"
+    ]
+   ],
+   "dilemma": [
+    "梅森总是最后一个离开。今晚训练结束，他把画好的跑位图递给了你。",
+    "Mason always leaves last. Tonight he hands you a diagram of his plays."
+   ],
+   "answers": [
+    [
+     "把最后一投交给替补",
+     "Give the bench the last shot"
+    ],
+    [
+     "请王牌一起拆解录像",
+     "Review film with the ace"
+    ]
+   ],
+   "ending": [
+    [
+     "梅森站到了底角。伊森这一次抬头，看到了他。",
+     "Mason took the corner. This time Ethan looked up and saw him."
+    ],
+    [
+     "伊森把自己的失误剪在了最前面。第二天，整个队都来看片了。",
+     "Ethan put his own mistakes first. Everyone showed up for film the next day."
+    ]
+   ]
+  },
+  {
+   "coach": [
+    "朴教练",
+    "Coach Park"
+   ],
+   "players": [
+    2,
+    7,
+    8
+   ],
+   "focus": [
+    1,
+    0,
+    3
+   ],
+   "hint": [
+    "跑进落点圈，垫球后跟着二传的金圈冲到网前扣球。也可以在网前拦网。",
+    "Get inside the ring and dig. Chase the set to the gold ring and spike, or block at the net."
+   ],
+   "plays": [
+    [
+     "快攻",
+     "Quick attack"
+    ],
+    [
+     "保护接应",
+     "Coverage"
+    ],
+    [
+     "深区强攻",
+     "Deep spike"
+    ]
+   ],
+   "signature": [
+    [
+     "鱼跃救球",
+     "Diving save"
+    ],
+    [
+     "高点扣杀",
+     "Sky spike"
+    ]
+   ],
+   "dilemma": [
+    "队长艾娃的嗓子哑了。球落在两个人之间，谁都不敢先喊。",
+    "Ava has lost her voice. Between two players the ball drops in silence."
+   ],
+   "answers": [
+    [
+     "让艾娃设计手势",
+     "Ask Ava for hand signs"
+    ],
+    [
+     "陪克洛伊练习喊「我来」",
+     "Practice calling “mine” with Chloe"
+    ]
+   ],
+   "ending": [
+    [
+     "艾娃比出两根手指，所有人同时换位。",
+     "Two fingers from Ava and everyone rotated together."
+    ],
+    [
+     "克洛伊的「我来」盖过了看台上的鼓声。",
+     "Chloe’s call drowned out the drums in the stands."
+    ]
+   ]
+  },
+  {
+   "coach": [
+    "席尔瓦教练",
+    "Coach Silva"
+   ],
+   "players": [
+    3,
+    9,
+    10
+   ],
+   "focus": [
+    4,
+    5,
+    2
+   ],
+   "hint": [
+    "上下移动改变射门落点。等门将扑向另一侧，再把球射进空当。",
+    "Move up or down to aim. Shoot at the open side while the keeper moves away."
+   ],
+   "plays": [
+    [
+     "边路突进",
+     "Wing run"
+    ],
+    [
+     "短传渗透",
+     "Short passes"
+    ],
+    [
+     "远射",
+     "Long shot"
+    ]
+   ],
+   "signature": [
+    [
+     "变速过人",
+     "Change of pace"
+    ],
+    [
+     "弧线球",
+     "Curling shot"
+    ]
+   ],
+   "dilemma": [
+    "里奥想带伤争取球探的注意。诺亚把替补名单塞给你。",
+    "Leo wants to play hurt for a scout. Noah slips you the bench list."
+   ],
+   "answers": [
+    [
+     "让里奥在场边指挥",
+     "Have Leo direct from the bench"
+    ],
+    [
+     "请诺亚带替补上场",
+     "Ask Noah to lead the reserves"
+    ]
+   ],
+   "ending": [
+    [
+     "里奥第一次发现，从边线也能看出一脚绝妙的直塞。",
+     "Leo spotted a perfect through ball from the sideline."
+    ],
+    [
+     "诺亚把替补的名字写进了校报的赛后诗里。",
+     "Noah put the reserves’ names in his postgame poem."
+    ]
+   ]
+  },
+  {
+   "coach": [
+    "布鲁克斯教练",
+    "Coach Brooks"
+   ],
+   "players": [
+    11,
+    12,
+    13
+   ],
+   "focus": [
+    6,
+    4,
+    7
+   ],
+   "hint": [
+    "持球冲过右侧达阵线。向前传球后，等球接近队友时按接球，随后控制接球手。",
+    "Cross the right goal line. After a forward pass, catch as the ball reaches your receiver, then run."
+   ],
+   "plays": [
+    [
+     "地面强攻",
+     "Power run"
+    ],
+    [
+     "交叉掩护",
+     "Crossing routes"
+    ],
+    [
+     "长传突袭",
+     "Deep pass"
+    ]
+   ],
+   "signature": [
+    [
+     "转身突破",
+     "Spin move"
+    ],
+    [
+     "单手接球",
+     "One-hand catch"
+    ]
+   ],
+   "dilemma": [
+    "布莱克第一次穿上队服，号码却被印错了。卡特说比赛要开始了。",
+    "Blake’s first jersey has the wrong number. Carter says kickoff is close."
+   ],
+   "answers": [
+    [
+     "请卡特帮忙缝好号码",
+     "Ask Carter to stitch the number"
+    ],
+    [
+     "让洛根召集大家换上旧队服",
+     "Have Logan bring the old jerseys"
+    ]
+   ],
+   "ending": [
+    [
+     "卡特在歪歪扭扭的缝线下绣了一片枫叶。",
+     "Carter embroidered a maple leaf beneath the uneven stitches."
+    ],
+    [
+     "洛根说，衣服可以旧，谁都不能被落下。",
+     "Old jerseys, Logan said. Nobody left behind."
+    ]
+   ]
+  },
+  {
+   "coach": [
+    "陈教练",
+    "Coach Chen"
+   ],
+   "players": [
+    4,
+    14,
+    15
+   ],
+   "focus": [
+    1,
+    8,
+    5
+   ],
+   "hint": [
+    "追到来球落点，挥拍或高吊。上下选边，连续打两个对角，让对手来不及回位。",
+    "Chase the landing spot, swing or lob. Aim up or down and switch corners before your rival recovers."
+   ],
+   "plays": [
+    [
+     "抢网",
+     "Net rush"
+    ],
+    [
+     "底线防守",
+     "Baseline"
+    ],
+    [
+     "强力斜线",
+     "Crosscourt"
+    ]
+   ],
+   "signature": [
+    [
+     "滑步救球",
+     "Sliding return"
+    ],
+    [
+     "压线抽击",
+     "Line drive"
+    ]
+   ],
+   "dilemma": [
+    "麦迪逊从不打双打。亨利替她留了个位置，却不敢再问。",
+    "Madison never plays doubles. Henry has saved her a spot but is afraid to ask again."
+   ],
+   "answers": [
+    [
+     "陪亨利练一次双打",
+     "Play doubles with Henry"
+    ],
+    [
+     "给麦迪逊留一片空场",
+     "Leave Madison an open court"
+    ]
+   ],
+   "ending": [
+    [
+     "亨利捡起第二副球拍时，麦迪逊已经站在网前等他了。",
+     "Henry picked up a second racket. Madison was waiting at the net."
+    ],
+    [
+     "麦迪逊一个人发完最后一筐球，主动约了明天的双打。",
+     "After one last basket of solo serves, Madison asked to play doubles tomorrow."
+    ]
+   ]
+  }
+ ],
+ "roles": [
+  [
+   "队员",
+   "Member"
+  ],
+  [
+   "首发",
+   "Starter"
+  ],
+  [
+   "副队长",
+   "Vice captain"
+  ],
+  [
+   "队长",
+   "Captain"
+  ]
+ ],
+ "opponents": [
+  [
+   "松岭高中",
+   "Pine Ridge"
+  ],
+  [
+   "河湾高中",
+   "Riverbend"
+  ],
+  [
+   "北岸高中",
+   "Northshore"
+  ],
+  [
+   "湖区联队",
+   "Lakeside United"
+  ],
+  [
+   "校友联队",
+   "Alumni XI"
+  ]
+ ],
+ "playEffects": [
+  [
+   "启动更快，冲刺更长",
+   "Faster movement and longer bursts"
+  ],
+  [
+   "传接容错更大，队友跑位更快",
+   "Wider catches and quicker support"
+  ],
+  [
+   "射程和球速提升",
+   "Longer range and faster shots"
+  ]
+ ],
+ "matchModes": [
+  [
+   "手动比赛",
+   "Manual"
+  ],
+  [
+   "关键回合",
+   "Key plays"
+  ],
+  [
+   "自动模拟",
+   "Simulate"
+  ]
+ ],
+ "venues": [
+  18,
+  16,
+  10,
+  11,
+  9
+ ],
+ "stories": [
+  [
+   12,
+   9,
+   12,
+   0,
+   "湖底的铁盒",
+   "The sunken tin",
+   "外婆要卖掉老房子了。我们埋在树下的饼干盒还在吗？",
+   "Grandma is selling the house. Remember the cookie tin we buried?",
+   "我挖错了三棵树。要是连这些都记错了呢？",
+   "Three wrong trees. What if my other memories are wrong too?",
+   "沿着旧照片里的树影找",
+   "Follow the shadows in our old photo",
+   "盒子里有两张车票，背面写着「以后也要一起回家」。",
+   "Two tickets. On the back: “Let’s always walk home together.”",
+   "我成了镇上的口述史志愿者。第一段采访，留给你。",
+   "I record local histories now. My first interview is yours."
+  ],
+  [
+   18,
+   1,
+   19,
+   1,
+   "最后一球",
+   "The last shot",
+   "我哥留下的奖杯擦得比我自己那座还亮。",
+   "My brother’s trophy shines brighter than mine.",
+   "最后两秒我看见梅森了。我怕把球给他，爸就只记得他。",
+   "I saw Mason open. I was afraid Dad would only remember him.",
+   "把计分牌关掉再打一次",
+   "Replay with the scoreboard off",
+   "这次我传了。爸说，他最喜欢的就是那一球。",
+   "I passed. Dad said that was his favorite play.",
+   "我开始带少年队了。第一课是抬头看队友。",
+   "I coach kids now. Lesson one: look up."
+  ],
+  [
+   16,
+   3,
+   3,
+   0,
+   "我来",
+   "Mine",
+   "妈妈上夜班，我总是等弟弟睡了再来练接球。",
+   "Mom works nights. I practice once my brother falls asleep.",
+   "其实手臂酸得抬不起来。我怕一休息就没人要我。",
+   "My arms ache. What if nobody needs me once I take a break?",
+   "在轮换表上留一个空格",
+   "Leave a rest slot on the rotation",
+   "艾娃替我喊了「我来」。原来坐在场边也算队里的人。",
+   "Ava called “Mine!” I still felt part of the team on the bench.",
+   "我在读运动康复。第一篇报告写的是休息。",
+   "I study sports rehab. My first paper was about rest."
+  ],
+  [
+   15,
+   4,
+   23,
+   2,
+   "草叶书签",
+   "Grass bookmark",
+   "外婆寄来的诗集，夹着一张她当年的球票。",
+   "Grandma sent a book of poems with her old match ticket inside.",
+   "我写了首关于输球的诗，不敢署名。",
+   "I wrote a poem about losing. I can’t put my name on it.",
+   "把诗读给空看台听",
+   "Read it to empty bleachers",
+   "校报把诗登在比分旁边，名字是我自己写上去的。",
+   "The poem ran beside the scores. I signed it myself.",
+   "我给联赛写专栏了，还是喜欢写散场以后。",
+   "I cover the league. My favorite part is still after the whistle."
+  ],
+  [
+   19,
+   8,
+   8,
+   3,
+   "球包里的秘密",
+   "In my racket bag",
+   "家里公寓不许养猫。球场旁那只小灰猫只认我的脚步声。",
+   "Our lease bans pets. A gray stray knows my footsteps.",
+   "救助站找到领养人了。我该替它高兴，对吧？",
+   "They found a family for her. I should be happy, right?",
+   "给小灰做一枚名牌",
+   "Make her a name tag",
+   "新主人发了照片。它睡在我的旧网球袜里。",
+   "Her new family sent a photo. She sleeps in my tennis socks.",
+   "我在给救助站当寄养家庭。这回房子是我自己租的。",
+   "I foster cats now. This time I picked the apartment."
+  ],
+  [
+   18,
+   2,
+   6,
+   2,
+   "板凳上的战术本",
+   "The bench notebook",
+   "我妈每场都提前下班，我却一直坐替补席。",
+   "Mom leaves work early for every game I sit out.",
+   "教练想借我的笔记。我还想上场，不想只当记录员。",
+   "Coach wants my notes. I want minutes, not a clipboard.",
+   "把自己的跑位也画进去",
+   "Draw yourself into the play",
+   "那条虚线成了我第一次得分的路线。",
+   "That dotted line became my first basket.",
+   "大学队给我留了试训号。我带上了那本旧笔记。",
+   "I got a college tryout. I packed that old notebook."
+  ],
+  [
+   31,
+   6,
+   14,
+   1,
+   "半场也算主场",
+   "Half a court",
+   "我爸修好了广场的篮架，总有人说这块场不归我们。",
+   "Dad fixed the square’s hoop. People still say it isn’t our court.",
+   "我不想每次都得赢了才有资格留下。",
+   "Why should I have to win just to stay?",
+   "用粉笔画一张轮流表",
+   "Chalk a sign-up board",
+   "今天有人主动问我，下一组还缺人吗？",
+   "Today someone asked if our next game needed one more.",
+   "周三的三对三还在办，给你留了一件背心。",
+   "Wednesday pickup is still on. I saved you a jersey."
+  ],
+  [
+   16,
+   12,
+   2,
+   2,
+   "不在场的队长",
+   "Off duty",
+   "家里三个妹妹，队里十二个人。所有人都等我安排。",
+   "Three sisters, twelve players. Everyone waits for my plan.",
+   "如果我消失一个下午，他们会不会更开心？",
+   "Would they be happier without me for an afternoon?",
+   "让队友轮流带一次热身",
+   "Rotate warm-up leaders",
+   "杰登带大家跳了十分钟怪舞。我笑得吹不响哨子。",
+   "Jayden led a ridiculous dance. I laughed too hard to whistle.",
+   "我在学管理，终于知道分工不等于偷懒。",
+   "I study management. Delegating isn’t slacking."
+  ],
+  [
+   25,
+   7,
+   29,
+   0,
+   "笑脸记号",
+   "The smiley",
+   "我和姐姐以前总在彼此的书包里藏笑话。",
+   "My sister and I hid jokes in each other’s bags.",
+   "这次玩笑开过头了。布莱克整周都没跟我说话。",
+   "I went too far. Blake hasn’t spoken to me all week.",
+   "擦掉海报上的外号",
+   "Erase the nickname on the poster",
+   "我道歉的时候没讲笑话。他终于肯看我了。",
+   "I apologized without a punchline. He looked up.",
+   "我办起了即兴剧场，第一条规矩是可以说停。",
+   "My improv club has one rule: anyone can call stop."
+  ],
+  [
+   10,
+   5,
+   17,
+   1,
+   "左脚的弧线",
+   "The left curve",
+   "叔叔教我踢球时总说，右脚够用就行。",
+   "Uncle always said one good foot was enough.",
+   "决赛我多倒了一脚，空门就没了。",
+   "In the final I switched feet and lost an open goal.",
+   "摆一排纸杯练左脚传球",
+   "Set out cups for left-foot passes",
+   "我踢倒了最后一只杯子，叔叔悄悄把它捡回了家。",
+   "I hit the last cup. Uncle quietly took it home.",
+   "客场明信片到了吗？那一脚传中是左脚！",
+   "Get my postcard? That cross was left-footed!"
+  ],
+  [
+   10,
+   11,
+   11,
+   3,
+   "越过中线",
+   "Beyond midfield",
+   "爸妈早就替我选好了大学，连宿舍都看过了。",
+   "My parents picked my college and even toured the dorms.",
+   "我想去外州踢球，可他们还不知道我报了名。",
+   "I applied out of state to play. They don’t know yet.",
+   "标出客场和回家的车次",
+   "Map the buses home",
+   "妈妈圈出了第一场主场赛的日期。",
+   "Mom circled my first home game.",
+   "那条跨州巴士开得很慢，刚好够我写一整封信。",
+   "The interstate bus is slow enough to write a whole letter."
+  ],
+  [
+   30,
+   10,
+   5,
+   0,
+   "不塌的舒芙蕾",
+   "The soufflé",
+   "爷爷的食谱最后一页被面粉粘住了。",
+   "Flour glued Grandpa’s last recipe page shut.",
+   "大家要我带吃的去聚会，我没敢说自己想当甜点师。",
+   "They want treats for the party. I never told them I want to bake professionally.",
+   "试烤三种不同温度的小蛋糕",
+   "Try three baking temperatures",
+   "队友抢光了试吃，还在盒子上签了「主厨」。",
+   "The team emptied the box and signed it “Chef.”",
+   "我的第一份甜点菜单，封面就是那页食谱。",
+   "My first dessert menu has that recipe on its cover."
+  ],
+  [
+   11,
+   3,
+   27,
+   2,
+   "暂停时间",
+   "Time out",
+   "爸爸给我订了从早上六点开始的训练表。",
+   "Dad made a schedule starting at six.",
+   "我连周日睡到九点都会觉得自己在输。",
+   "Even sleeping in on Sunday feels like losing.",
+   "把周日上午涂成空白",
+   "Clear Sunday morning",
+   "星期天我睡到十点。醒来居然很想打球。",
+   "I slept until ten. I woke up wanting to play.",
+   "现在我每周空出半天，留给没有计划的事。",
+   "I save half a day each week for no plans at all."
+  ],
+  [
+   11,
+   9,
+   30,
+   3,
+   "最后一排",
+   "The back row",
+   "刚搬来时，家里只有我听得懂教练的口音。",
+   "When we moved here only I understood Coach’s accent.",
+   "在家能说个不停，一到场上就发不出声音。",
+   "I talk nonstop at home. On the field nothing comes out.",
+   "约定一个不用说话的手势",
+   "Agree on a silent signal",
+   "最后一排回了我同样的手势。我终于喊出来了。",
+   "The back row signed back. I finally called the play.",
+   "我在新生营当向导，总会先看看最后一排。",
+   "I guide new students. I always check the back row."
+  ],
+  [
+   9,
+   4,
+   2,
+   1,
+   "会员卡之外",
+   "Beyond the club",
+   "我家每年都给私人球场续费。队友却没法进去。",
+   "My family renews our court membership. Teammates can’t come in.",
+   "我说请客的时候，他们反而不说话了。",
+   "Everyone went quiet when I offered to pay.",
+   "把练习移到公共球场",
+   "Move practice to public courts",
+   "这次大家轮流带球。我的工作是捡球。",
+   "Everyone brought balls. I got retrieval duty.",
+   "我申请到了社区球场修缮基金，来试试新网吧。",
+   "We won a court grant. Come try the new net."
+  ],
+  [
+   9,
+   8,
+   26,
+   3,
+   "界内一厘米",
+   "An inch inside",
+   "姐姐每次陪我练球，我都挑她的错。",
+   "I pick apart every shot my sister makes.",
+   "她把球拍收起来了。那句「打得好」怎么这么难说？",
+   "She packed her racket. Why is “good shot” so hard to say?",
+   "只记录对方的好球",
+   "Keep track of great shots only",
+   "她赢了。我第一次觉得赛后握手不够，想抱一下。",
+   "She won. For once a handshake didn’t feel like enough.",
+   "我和姐姐报了双打。你绝对猜不到谁先提的。",
+   "My sister and I entered doubles. Guess whose idea it was."
+  ],
+  [
+   24,
+   6,
+   9,
+   1,
+   "最后一班车",
+   "Last bus",
+   "妈妈开晚班车。小时候我就在车站等她。",
+   "Mom drives nights. I grew up waiting at the stop.",
+   "有人说滑板留下的划痕都是我弄的。",
+   "They blamed me for every skate mark here.",
+   "一起修好长椅边缘",
+   "Sand the bench edge together",
+   "司机们帮我申请了一小块练习场。",
+   "The drivers helped get us a practice spot.",
+   "我在画滑板公园的设计图，入口留了个公交站。",
+   "My skate park design starts at a bus stop."
+  ],
+  [
+   19,
+   10,
+   21,
+   2,
+   "镜头的另一边",
+   "Other side of the lens",
+   "我翻了家里五年的照片，没找到一张有自己的。",
+   "Five years of family photos. I’m not in one.",
+   "我怕别人拍出来的我和我想的不一样。",
+   "What if I don’t look like myself through someone else’s lens?",
+   "用倒计时拍一张合影",
+   "Set a self-timer together",
+   "照片糊了，可我第一次没按删除。",
+   "It’s blurry. For once I didn’t hit delete.",
+   "摄影展入口就是那张糊掉的自拍。",
+   "That blurry selfie opens my exhibition."
+  ],
+  [
+   15,
+   2,
+   24,
+   1,
+   "会议结束后",
+   "After adjournment",
+   "家里把我的奖状贴满了冰箱，连演出票都没地方放。",
+   "Awards cover our fridge. No room for concert tickets.",
+   "我想辞掉一个职务，去听一次完整的演出。",
+   "I want to quit one committee and hear a whole show.",
+   "把主持稿交给副会长",
+   "Hand the notes to the deputy",
+   "安可响起的时候，我的手机一次都没亮。",
+   "My phone stayed dark through the encore.",
+   "我在大学电台主持深夜摇滚。记得点歌。",
+   "I host midnight rock on college radio. Send requests."
+  ],
+  [
+   31,
+   7,
+   4,
+   1,
+   "放学铃采样",
+   "The bell sample",
+   "家里隔音很差，我只能趁洗衣机转的时候练琴。",
+   "Thin walls. I play while the washer spins.",
+   "我的歌总被说像别人的。我到底有什么声音？",
+   "My songs always sound like someone else. What’s my sound?",
+   "录下广场的脚步声",
+   "Record footsteps in the square",
+   "鼓点是洗衣机，前奏是放学铃。这次没人猜错作者。",
+   "Washer beat, school bell intro. Everyone knew it was mine.",
+   "第一张唱片的尾声里还有你的脚步。",
+   "Your footsteps close my first record."
+  ],
+  [
+   26,
+   12,
+   12,
+   3,
+   "两张电影票",
+   "Two tickets",
+   "爸妈轮流在外地工作，周五我常常一个人吃饭。",
+   "My parents alternate travel weeks. Fridays I eat alone.",
+   "我提前买两张票，是因为怕直接问会被拒绝。",
+   "I buy two tickets because I’m scared to ask first.",
+   "在售票处练习开口邀请",
+   "Practice an invitation at the box office",
+   "我只买了一张，旁边那张是朋友自己买的。",
+   "I bought one. A friend bought the seat beside me.",
+   "我办了周五电影夜，独自来的人也有人留座。",
+   "I host Friday movies. Solo guests get a seat saved."
+  ],
+  [
+   12,
+   5,
+   28,
+   2,
+   "第十三种蓝",
+   "A thirteenth blue",
+   "妈妈想把我的画挂在店里，我却藏起了整本速写。",
+   "Mom wants to hang my work. I hid the sketchbook.",
+   "我调了十二种蓝，还是不像搬家那天的湖。",
+   "Twelve blues and none match the lake on moving day.",
+   "把颜料放在水面反光旁",
+   "Compare swatches against the ripples",
+   "那天湖里映着搬家卡车。缺的是一点橙。",
+   "The moving truck reflected in the water. I needed orange.",
+   "湖边那幅新壁画，右下角藏了一辆橙色卡车。",
+   "Find the tiny orange truck in my lakeside mural."
+  ],
+  [
+   33,
+   1,
+   8,
+   0,
+   "没有最高分",
+   "No high score",
+   "我和表姐共用一个游戏账号，她搬走后就没再上线。",
+   "My cousin shared my account. She stopped logging in after moving.",
+   "我怕破了她的纪录，最后一点痕迹都会消失。",
+   "If I beat her score, what will be left of her?",
+   "抄下排行榜上的名字",
+   "Copy the leaderboard names",
+   "我把照片发给她。她回了四个字：双人模式？",
+   "I sent her a photo. She replied: “Co-op?”",
+   "我做了个双人游戏。没有排名，只有通关合照。",
+   "I made a co-op game. No rankings, just a victory photo."
+  ],
+  [
+   25,
+   11,
+   3,
+   2,
+   "撤下的头条",
+   "The retracted headline",
+   "舅舅在镇报工作。他说独家新闻得靠抢。",
+   "My uncle at the paper says scoops are a race.",
+   "我把未经证实的转学消息写进了头条。",
+   "I put an unverified transfer rumor on the front page.",
+   "把更正印在原来的位置",
+   "Print a correction in the same spot",
+   "亚历克斯读完更正，愿意接受我的第一次正式采访。",
+   "Alex read the correction and agreed to an interview.",
+   "镇报录用我了。面试时我带去的是那篇更正。",
+   "The paper hired me. I brought the correction to my interview."
+  ],
+  [
+   15,
+   3,
+   15,
+   3,
+   "借书卡上的名字",
+   "A library name",
+   "家里搬过六次。每到一个地方，我都先办借书卡。",
+   "Six moves. At every stop I get a library card first.",
+   "我不愿意记住别人的名字，告别的时候会容易点。",
+   "I avoid learning names. Goodbyes are easier that way.",
+   "在书签上写下彼此的名字",
+   "Write our names on bookmarks",
+   "我续借了这本书。第一次，我知道下个月还在这里。",
+   "I renewed the book. For once I know I’ll be here next month.",
+   "我换了地址，没换号码。这次是我先联系你。",
+   "New address, same number. This time I reached out first."
+  ]
+ ],
+ "gifts": [
+  [
+   "曲奇",
+   "Cookie"
+  ],
+  [
+   "运动腕带",
+   "Wristband"
+  ],
+  [
+   "手账本",
+   "Notebook"
+  ],
+  [
+   "小徽章",
+   "Pin"
+  ]
+ ],
+ "chapters": [
+  [
+   "心事",
+   "A secret"
+  ],
+  [
+   "难题",
+   "A dilemma"
+  ],
+  [
+   "赴约",
+   "Meet up"
+  ],
+  [
+   "回音",
+   "Afterwards"
+  ],
+  [
+   "约定",
+   "A promise"
+  ],
+  [
+   "重逢",
+   "Reunion"
+  ]
+ ],
+ "discoveries": [
+  [
+   "调焦看星星",
+   "Focus the telescope",
+   "星轨底片",
+   "Star trail film"
+  ],
+  [
+   "爬到山脊",
+   "Hike the ridge",
+   "登顶印章",
+   "Summit stamp"
+  ],
+  [
+   "烤棉花糖",
+   "Toast marshmallows",
+   "营地徽章",
+   "Camp badge"
+  ],
+  [
+   "寻找彩虹",
+   "Look for a rainbow",
+   "七色水滴",
+   "Rainbow droplet"
+  ],
+  [
+   "辨认脚印",
+   "Track animals",
+   "鹿蹄拓印",
+   "Deer tracks"
+  ],
+  [
+   "点亮航灯",
+   "Light the beacon",
+   "旧海图",
+   "Nautical chart"
+  ],
+  [
+   "在月光下拾贝",
+   "Collect shells by moonlight",
+   "月光贝",
+   "Moon shell"
+  ],
+  [
+   "采摘苹果",
+   "Pick apples",
+   "红苹果",
+   "Red apple"
+  ],
+  [
+   "沿小径慢跑",
+   "Run the trail",
+   "计时卡",
+   "Split card"
+  ],
+  [
+   "练习发球",
+   "Serve practice",
+   "旧网球",
+   "Vintage tennis ball"
+  ],
+  [
+   "绕桩练习",
+   "Dribble drill",
+   "草坪标本",
+   "Pressed grass"
+  ],
+  [
+   "研究战术板",
+   "Study plays",
+   "战术便签",
+   "Play diagram"
+  ],
+  [
+   "放一艘纸船",
+   "Launch a paper boat",
+   "湖畔涟漪",
+   "Lake ripples"
+  ],
+  [
+   "试试垂钓",
+   "Go fishing",
+   "银色鱼鳞",
+   "Silver scale"
+  ],
+  [
+   "翻找旧奖柜",
+   "Search the trophy case",
+   "旧队徽",
+   "Old team pin"
+  ],
+  [
+   "翻阅校史",
+   "Read local history",
+   "借书卡",
+   "Library card"
+  ],
+  [
+   "整理球网",
+   "Set up the net",
+   "队员丝带",
+   "Team ribbon"
+  ],
+  [
+   "领取储物柜",
+   "Claim a locker",
+   "17 号钥匙",
+   "Key No. 17"
+  ],
+  [
+   "捡回看台下的球",
+   "Retrieve a lost ball",
+   "签名球卡",
+   "Signed card"
+  ],
+  [
+   "野餐听鸟鸣",
+   "Listen to birds",
+   "蓝色羽毛",
+   "Blue feather"
+  ],
+  [
+   "帮忙修船",
+   "Patch a canoe",
+   "船屋绳结",
+   "Sailor’s knot"
+  ],
+  [
+   "帮忙收玉米",
+   "Harvest corn",
+   "金色玉米",
+   "Golden corn"
+  ],
+  [
+   "翻看童年相册",
+   "Browse childhood photos",
+   "旧合影",
+   "Old snapshot"
+  ],
+  [
+   "整理书桌",
+   "Tidy the desk",
+   "搬家前的信",
+   "Letter from home"
+  ],
+  [
+   "看校车路线",
+   "Study bus routes",
+   "校车票",
+   "School bus pass"
+  ],
+  [
+   "逛二手唱片店",
+   "Browse records",
+   "绝版唱片",
+   "Rare record"
+  ],
+  [
+   "看电影",
+   "Watch a movie",
+   "电影票根",
+   "Ticket stub"
+  ],
+  [
+   "坐摩天轮",
+   "Ride the Ferris wheel",
+   "纪念代币",
+   "Fair token"
+  ],
+  [
+   "做压花",
+   "Press flowers",
+   "野花书签",
+   "Floral bookmark"
+  ],
+  [
+   "照顾幼犬",
+   "Care for puppies",
+   "小爪印",
+   "Paw print"
+  ],
+  [
+   "跟妈妈学烘焙",
+   "Bake with Mom",
+   "家庭食谱",
+   "Family recipe"
+  ],
+  [
+   "在喷泉许愿",
+   "Make a wish",
+   "许愿铜币",
+   "Wishing coin"
+  ],
+  [
+   "尝尝招牌汉堡",
+   "Try the diner special",
+   "复古餐牌",
+   "Retro menu"
+  ],
+  [
+   "挑战街机纪录",
+   "Chase a high score",
+   "像素贴纸",
+   "Arcade sticker"
+  ],
+  [
+   "在沙滩寻宝",
+   "Beachcomb",
+   "蓝色海玻璃",
+   "Sea glass"
+  ]
+ ],
+ "townsfolk": [
+  "Ada",
+  "Adrian",
+  "Aiden",
+  "Amber",
+  "Amy",
+  "Andres",
+  "Arlo",
+  "Audrey",
+  "Ben",
+  "Brianna",
+  "Caleb",
+  "Camila",
+  "Casey",
+  "Charlie",
+  "Clara",
+  "Connor",
+  "Daisy",
+  "Daniel",
+  "Dean",
+  "Ellie",
+  "Evan",
+  "Felix",
+  "Finn",
+  "Fiona",
+  "Freya",
+  "Gabe",
+  "Hazel",
+  "Hugo",
+  "Iris",
+  "Ivy",
+  "Jade",
+  "James",
+  "Jamie",
+  "Jodie",
+  "Jordan",
+  "Jules",
+  "Kai",
+  "Kate",
+  "Kayla",
+  "Kira",
+  "Landon",
+  "Layla",
+  "Liam",
+  "Lila",
+  "Lucy",
+  "Max",
+  "Maya",
+  "Milo",
+  "Nina",
+  "Owen",
+  "Piper",
+  "Quinn",
+  "Ruby",
+  "Sam",
+  "Serena",
+  "Theo",
+  "Tyler",
+  "Uma",
+  "Will",
+  "Wyatt"
+ ],
+ "jobs": [
+  [
+   "花店店员",
+   "Florist"
+  ],
+  [
+   "校车司机",
+   "Bus driver"
+  ],
+  [
+   "图书管理员",
+   "Librarian"
+  ],
+  [
+   "咖啡师",
+   "Barista"
+  ],
+  [
+   "校工",
+   "Caretaker"
+  ],
+  [
+   "烘焙学徒",
+   "Apprentice"
+  ],
+  [
+   "乐队鼓手",
+   "Drummer"
+  ],
+  [
+   "交换生",
+   "Exchange student"
+  ],
+  [
+   "田径队员",
+   "Runner"
+  ],
+  [
+   "戏剧社成员",
+   "Drama student"
+  ],
+  [
+   "校报摄影",
+   "Photographer"
+  ],
+  [
+   "社团经理",
+   "Club manager"
+  ]
+ ],
+ "tasks": [
+  [
+   "在家休息",
+   "Home"
+  ],
+  [
+   "等校车",
+   "Waiting for the bus"
+  ],
+  [
+   "上课",
+   "In class"
+  ],
+  [
+   "午休",
+   "Lunch break"
+  ],
+  [
+   "训练",
+   "Training"
+  ],
+  [
+   "社团活动",
+   "Club time"
+  ],
+  [
+   "值班",
+   "On shift"
+  ],
+  [
+   "散步",
+   "Taking a walk"
+  ],
+  [
+   "自习",
+   "Studying"
+  ],
+  [
+   "看电影",
+   "At the movies"
+  ],
+  [
+   "参加节庆",
+   "At the festival"
+  ],
+  [
+   "庆生",
+   "Birthday party"
+  ],
+  [
+   "在路上",
+   "On the way"
+  ],
+  [
+   "吃晚饭",
+   "Dinner"
+  ],
+  [
+   "读书",
+   "Reading"
+  ],
+  [
+   "画画",
+   "Sketching"
+  ],
+  [
+   "练琴",
+   "Rehearsing"
+  ],
+  [
+   "坐校车",
+   "On the school bus"
+  ]
+ ],
+ "people": [
+  [
+   "莉莉",
+   "Lily",
+   554,
+   326,
+   1,
+   0,
+   1,
+   "还记得我们小时候的约定吗？放学后，谁先到湖边，谁就能挑冰淇淋的口味！",
+   "Remember our deal? First one to the lake gets to pick the ice cream flavor!"
+  ],
+  [
+   "伊森",
+   "Ethan",
+   776,
+   262,
+   3,
+   3,
+   1,
+   "我把最后一球留给你。瞄准篮筐后沿，别看脚下。",
+   "Last shot’s yours. Eyes on the rim, not your feet."
+  ],
+  [
+   "克洛伊",
+   "Chloe",
+   346,
+   325,
+   2,
+   1,
+   4,
+   "练排球最难的是喊出那句「我来！」。我到现在还在练。",
+   "The hardest part of volleyball? Calling “mine!” I’m still practicing."
+  ],
+  [
+   "诺亚",
+   "Noah",
+   498,
+   491,
+   0,
+   2,
+   2,
+   "球场边的草今天刚剪过，闻起来像我外婆家的夏天。",
+   "Fresh-cut grass. Smells like summers at Grandma’s."
+  ],
+  [
+   "麦迪逊",
+   "Madison",
+   277,
+   320,
+   3,
+   1,
+   0,
+   "别告诉别人，我把网球包腾了一半给流浪猫的罐头。",
+   "Between us, half my tennis bag is full of cat food."
+  ],
+  [
+   "梅森",
+   "Mason",
+   320,
+   289,
+   2,
+   0,
+   1,
+   "替补席看得最清楚。我把他们的传球路线都画下来了。",
+   "Best view in the house, the bench. I drew all their passing lanes."
+  ],
+  [
+   "佐伊",
+   "Zoe",
+   692,
+   312,
+   3,
+   3,
+   3,
+   "来一场三对三？我先挑你。",
+   "Three on three? First pick is you."
+  ],
+  [
+   "艾娃",
+   "Ava",
+   198,
+   280,
+   0,
+   1,
+   0,
+   "我在学着让别人也吹一回哨子。",
+   "I’m learning to let someone else hold the whistle."
+  ],
+  [
+   "杰登",
+   "Jayden",
+   720,
+   264,
+   3,
+   2,
+   4,
+   "球上那张笑脸？我可没带记号笔。",
+   "The grin on that ball? I don’t even own a marker."
+  ],
+  [
+   "里奥",
+   "Leo",
+   388,
+   270,
+   1,
+   0,
+   1,
+   "今天我想试试左脚射门。你来数进球！",
+   "Left-foot shots today. Keep score for me?"
+  ],
+  [
+   "伊莎贝拉",
+   "Isabella",
+   592,
+   271,
+   0,
+   2,
+   4,
+   "谁说后卫不能进球？",
+   "Who says defenders can’t score?"
+  ],
+  [
+   "洛根",
+   "Logan",
+   215,
+   270,
+   0,
+   1,
+   5,
+   "这是我做的第一盘不塌的舒芙蕾！",
+   "My first soufflés that didn’t collapse!"
+  ],
+  [
+   "卡特",
+   "Carter",
+   517,
+   318,
+   2,
+   0,
+   2,
+   "教练说我连休息都要列计划。",
+   "Coach says I even schedule my breaks."
+  ],
+  [
+   "布莱克",
+   "Blake",
+   801,
+   312,
+   3,
+   3,
+   1,
+   "叫战术的时候，最后一排能听见我吗？",
+   "Can the back row hear me call the play?"
+  ],
+  [
+   "亨利",
+   "Henry",
+   315,
+   305,
+   3,
+   1,
+   2,
+   "我爸订了室内场，不过我喜欢在风里打。",
+   "Dad booked an indoor court. I prefer the wind."
+  ],
+  [
+   "格蕾丝",
+   "Grace",
+   704,
+   285,
+   1,
+   0,
+   0,
+   "发球很有想法。下次试试落在界内？",
+   "Creative serve. Inside the lines next time?"
+  ],
+  [
+   "莱利",
+   "Riley",
+   343,
+   281,
+   0,
+   1,
+   5,
+   "我发现了一段特别长的下坡路。",
+   "Found a downhill stretch that goes on forever."
+  ],
+  [
+   "奥利弗",
+   "Oliver",
+   546,
+   276,
+   0,
+   1,
+   3,
+   "逆光拍的时候，枫叶像小灯泡。",
+   "Backlit maple leaves look like little lanterns."
+  ],
+  [
+   "索菲娅",
+   "Sophia",
+   647,
+   271,
+   3,
+   0,
+   4,
+   "学生会的会议结束以后，陪我去听摇滚？",
+   "Rock show after student council?"
+  ],
+  [
+   "卢卡斯",
+   "Lucas",
+   425,
+   309,
+   3,
+   1,
+   5,
+   "放学铃是个不错的前奏。",
+   "That last bell would make a good intro."
+  ],
+  [
+   "哈珀",
+   "Harper",
+   193,
+   317,
+   2,
+   3,
+   1,
+   "我把两张电影票都买了。你有空吗？",
+   "I got two tickets. Are you free?"
+  ],
+  [
+   "米娅",
+   "Mia",
+   352,
+   306,
+   4,
+   0,
+   4,
+   "我想给每个月的湖水都调一种蓝色。",
+   "I want to mix a different lake blue for each month."
+  ],
+  [
+   "迪伦",
+   "Dylan",
+   589,
+   328,
+   3,
+   1,
+   5,
+   "游戏厅那台机器的最高分是我的。暂时。",
+   "That arcade high score is mine. For now."
+  ],
+  [
+   "艾玛",
+   "Emma",
+   813,
+   277,
+   1,
+   0,
+   3,
+   "校报还缺一个头条。你有线索吗？",
+   "I still need a headline. Any leads?"
+  ],
+  [
+   "亚历克斯",
+   "Alex",
+   765,
+   311,
+   6,
+   0,
+   5,
+   "我以前住的地方，也有一座这样的钟楼。",
+   "There was a clock tower like this where I used to live."
+  ]
+ ],
+ "hangouts": [
+  22,
+  18,
+  16,
+  10,
+  9,
+  18,
+  18,
+  16,
+  16,
+  10,
+  10,
+  11,
+  11,
+  11,
+  9,
+  9,
+  24,
+  19,
+  15,
+  31,
+  26,
+  12,
+  33,
+  25,
+  15
+ ],
+ "clubs": [
+  [
+   "篮球",
+   "Basketball"
+  ],
+  [
+   "排球",
+   "Volleyball"
+  ],
+  [
+   "足球",
+   "Soccer"
+  ],
+  [
+   "美式橄榄球",
+   "Football"
+  ],
+  [
+   "网球",
+   "Tennis"
+  ]
+ ],
+ "initial": {
+  "version": 1,
+  "name": "Sam",
+  "gender": 0,
+  "pet": 0,
+  "look": {
+   "hair": 0,
+   "skin": 1,
+   "coat": 0,
+   "long": false,
+   "glasses": false
+  },
+  "day": 0,
+  "time": 460,
+  "x": 3582,
+  "y": 1502,
+  "visited": [
+   17
+  ],
+  "energy": 100,
+  "mood": 80,
+  "money": 85,
+  "study": 0,
+  "missed": 0,
+  "club": -1,
+  "lesson": -1,
+  "work": -1,
+  "friendOnly": false,
+  "skills": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "gifts": 2,
+  "hearts": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "talked": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "gifted": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "memory": "",
+  "partner": -1,
+  "platonic": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "dates": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "met": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "dateDay": -1,
+  "chapter": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "storyDay": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "response": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "promise": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "trust": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "bond": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "respect": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "rival": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "presents": [
+   0,
+   0,
+   0
+  ],
+  "birthdayGift": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "defer": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "datingSince": -1,
+  "coupleStep": 0,
+  "found": [],
+  "ride": 0,
+  "matches": 0,
+  "wins": 0,
+  "tradition": 0,
+  "attributes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "drills": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tactic": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "position": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "league": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "medals": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "results": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "matchDay": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "teamChoice": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "specialty": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controlSize": 1,
+  "guide": 0,
+  "guideHidden": false,
+  "topics": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "lastGift": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "growth": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "recollections": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "residents": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "familiarity": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "scenes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "inspected": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "lastUse": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "holidays": [],
+  "future": -1,
+  "signatures": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "alumniDay": -1
+ },
+ "width": 1024,
+ "height": 576,
+ "cols": 7,
+ "rows": 5,
+ "school": 17,
+ "home": 23,
+ "names": [
+  [
+   "山顶观测台",
+   "Observatory"
+  ],
+  [
+   "枫木山",
+   "Maple Peak"
+  ],
+  [
+   "松林营地",
+   "Pine Camp"
+  ],
+  [
+   "瀑布",
+   "Falls"
+  ],
+  [
+   "北岸林场",
+   "North Woods"
+  ],
+  [
+   "灯塔",
+   "Lighthouse"
+  ],
+  [
+   "月亮湾",
+   "Moon Bay"
+  ],
+  [
+   "果园",
+   "Orchard"
+  ],
+  [
+   "林间跑道",
+   "Forest Trail"
+  ],
+  [
+   "网球场",
+   "Tennis"
+  ],
+  [
+   "足球场",
+   "Soccer"
+  ],
+  [
+   "橄榄球场",
+   "Football"
+  ],
+  [
+   "枫木湖",
+   "Maple Lake"
+  ],
+  [
+   "木码头",
+   "Pier"
+  ],
+  [
+   "旧体育馆",
+   "Old Gym"
+  ],
+  [
+   "镇立图书馆",
+   "Library"
+  ],
+  [
+   "排球馆",
+   "Volleyball"
+  ],
+  [
+   "枫木高中",
+   "Maplewood High"
+  ],
+  [
+   "篮球馆",
+   "Basketball"
+  ],
+  [
+   "湖畔公园",
+   "Lake Park"
+  ],
+  [
+   "船屋",
+   "Boathouse"
+  ],
+  [
+   "西郊农场",
+   "West Farm"
+  ],
+  [
+   "莉莉家",
+   "Lily’s"
+  ],
+  [
+   "我家",
+   "Home"
+  ],
+  [
+   "校车站",
+   "Bus Stop"
+  ],
+  [
+   "商业街",
+   "Main St"
+  ],
+  [
+   "电影院",
+   "Cinema"
+  ],
+  [
+   "游乐园",
+   "Funfair"
+  ],
+  [
+   "野花谷",
+   "Wildflowers"
+  ],
+  [
+   "动物救助站",
+   "Pet Rescue"
+  ],
+  [
+   "妈妈的烘焙店",
+   "Bakery"
+  ],
+  [
+   "小镇广场",
+   "Town Square"
+  ],
+  [
+   "汉堡店",
+   "Diner"
+  ],
+  [
+   "游戏厅",
+   "Arcade"
+  ],
+  [
+   "海风沙滩",
+   "Beach"
+  ]
+ ],
+ "milestones": [
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   10,
+   15
+  ]
+ ],
+ "streets": [
+  23,
+  30,
+  25,
+  12,
+  18,
+  26,
+  24,
+  31,
+  2
+ ],
+ "places": [
+  0,
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13,
+  14,
+  15,
+  16,
+  19,
+  20,
+  21,
+  22,
+  27,
+  28,
+  29,
+  32,
+  33,
+  34
+ ],
+ "voices": [
+  [
+   "邻居 · 念旧，爱偷偷留纪念品",
+   "Neighbor · nostalgic collector",
+   "你瞧，侧门那棵树还在。小时候你非说它的根底下住着一条龙。",
+   "That tree by the side gate! You swore a dragon lived under it.",
+   "那……放学去敲敲树根？万一它还认得咱俩呢。",
+   "Should we knock after school? Maybe it remembers us."
+  ],
+  [
+   "篮球王牌 · 嘴硬好胜",
+   "Basketball ace · cocky",
+   "连进九个，偏偏第十个没进。别笑，你来试试？",
+   "Nine straight. Of course I miss number ten. Your turn, hotshot.",
+   "等下。你刚才一直在帮我数？……谢了。",
+   "Wait. You counted every shot? …Thanks."
+  ],
+  [
+   "排球手 · 热心爱逞强",
+   "Volleyball · brave facade",
+   "帮我拧下瓶盖？不是手酸！它、它本来就紧。",
+   "Could you open this? My arms are fine! It’s just a really tight cap.",
+   "行吧，胳膊确实有一点酸。今天不加练了。",
+   "Okay, a little sore. I’ll skip the extra drills."
+  ],
+  [
+   "足球后卫 · 喜欢诗歌",
+   "Soccer defender · poet",
+   "有个词卡了一早上。草叶上快要掉下来的那滴水，你会怎么写？",
+   "I need a word for a drop of water about to slip off a blade of grass.",
+   "算了。你刚才屏住呼吸那一下，比什么词都合适。",
+   "Never mind. The way you held your breath said it better."
+  ],
+  [
+   "网球王牌 · 慢热，喜欢动物",
+   "Tennis ace · reserved animal lover",
+   "嘘。长椅底下有双眼睛。你先别动。",
+   "Shh. Two eyes under the bench. Hold still.",
+   "它没跑。看来它也觉得，你这人还行。",
+   "It stayed. Guess it thinks you’re okay too."
+  ],
+  [
+   "篮球替补 · 敏感执着",
+   "Basketball reserve · persistent",
+   "球鞋底还是新的。我妈说挺省钱。哈。",
+   "My soles still look brand new. Mom says it saves money. Ha.",
+   "你不用替我说好话。陪我投两个就行。",
+   "No pep talk. Just shoot a couple with me."
+  ],
+  [
+   "篮球前锋 · 直爽",
+   "Basketball forward · outspoken",
+   "我在找个敢跟我抢篮板的。别装没听见啊。",
+   "I need someone who’ll fight me for rebounds. Don’t look away.",
+   "就你了。输了请喝柠檬水，我请也行。",
+   "You’re it. Loser buys lemonade. Or I will."
+  ],
+  [
+   "排球队长 · 可靠严谨",
+   "Volleyball captain · precise",
+   "护膝、哨子、水……总觉得少了什么。",
+   "Knee pads, whistle, water… what am I missing?",
+   "午饭。对。别让队里知道我忘了。",
+   "Lunch. Right. Don’t tell the team."
+  ],
+  [
+   "排球手 · 爱恶作剧",
+   "Volleyball · prankster",
+   "要是有个排球突然叫你的名字，先别叫老师。",
+   "If a volleyball says your name, don’t tell a teacher.",
+   "行行行，我把音箱拿出来。你刚才明明笑了。",
+   "Fine, I’ll take the speaker out. You totally laughed."
+  ],
+  [
+   "足球前锋 · 冲动乐观",
+   "Striker · impulsive optimist",
+   "看见那扇窗没？差两厘米。真的，就差两厘米！",
+   "See that window? Missed it by two inches. Two!",
+   "我去把球捡回来。你帮我看看老师走没走。",
+   "I’ll get the ball. Tell me if the teacher’s gone."
+  ],
+  [
+   "足球后卫 · 不服输",
+   "Defender · independent",
+   "教练让我别过中线。你猜我今天在哪儿吃的午饭？",
+   "Coach said not to cross midfield. Guess where I ate lunch.",
+   "就在白线上。又没过，对吧？",
+   "Right on the line. Didn’t cross it, did I?"
+  ],
+  [
+   "橄榄球手 · 温柔的烘焙迷",
+   "Football · gentle baker",
+   "你觉得，黄油多一点，会不会就不那么干？",
+   "Would a little more butter help with the dryness?",
+   "别怕，我说的是饼干。球我没动。",
+   "The cookies. I promise I didn’t butter the ball."
+  ],
+  [
+   "四分卫 · 完美主义",
+   "Quarterback · perfectionist",
+   "我给自己排了十五分钟发呆，已经迟了三分钟。",
+   "I blocked out fifteen minutes to do nothing. Already three minutes late.",
+   "要不你坐会儿？这十二分钟算咱俩的。",
+   "Sit down? The next twelve minutes are ours."
+  ],
+  [
+   "橄榄球新人 · 腼腆",
+   "Football rookie · shy",
+   "那个……刚才点名，后排听得清我说话吗？",
+   "Um… could you hear me at roll call from the back?",
+   "真的？那下次我试着不低头。",
+   "Really? Next time I’ll try looking up."
+  ],
+  [
+   "网球队员 · 守礼细心",
+   "Tennis · considerate",
+   "我带了两条干毛巾。你要哪条？",
+   "Two clean towels. Which one would you like?",
+   "蓝色那条？好。我就知道。",
+   "Blue? I had a feeling."
+  ],
+  [
+   "网球手 · 毒舌心软",
+   "Tennis · dry wit",
+   "怎么，想听夸奖？那你可找错人了。",
+   "Looking for compliments? Wrong person.",
+   "……不过你昨天没放弃。挺好。只说一次。",
+   "You didn’t give up yesterday, though. Good. Not saying it twice."
+  ],
+  [
+   "滑板少年 · 洒脱",
+   "Skater · free spirit",
+   "这块砖松了。每次滑过去都咔哒一下。",
+   "Loose brick here. Clicks every time I skate over it.",
+   "再来一块就有鼓点了。",
+   "One more and we’ve got a beat."
+  ],
+  [
+   "摄影社 · 害羞的观察者",
+   "Photographer · observant",
+   "别回头。你的影子刚好和树枝拼成了一对翅膀。",
+   "Don’t turn. Your shadow and those branches make wings.",
+   "我没拍。你说行，我才按快门。",
+   "I didn’t shoot. Not unless you say yes."
+  ],
+  [
+   "学生会 · 藏着叛逆心",
+   "Council · secret rebel",
+   "你要是看见我在值日表上涂黑了一格，就当没看见。",
+   "That black square on the duty roster? You saw nothing.",
+   "乐队彩排。总得给自己留一晚吧。",
+   "Band rehearsal. I get one night off, right?"
+  ],
+  [
+   "乐队吉他手 · 随性",
+   "Guitarist · easygoing",
+   "哒，哒哒，哒。再走两步，别停。",
+   "Da, da-da, da. Two more steps. Keep going.",
+   "你的脚步正好能接进副歌。",
+   "Your footsteps fit the chorus."
+  ],
+  [
+   "啦啦队 · 怕落单",
+   "Cheer squad · afraid of being left out",
+   "大家都在群里说要来。真到那天，不会只剩我吧？",
+   "Everybody said yes in the chat. What if only I turn up?",
+   "你到了给我发个句号。我下楼接你。",
+   "Text me a dot when you get there. I’ll come down."
+  ],
+  [
+   "美术社 · 想象力丰富",
+   "Artist · dreamer",
+   "借我看一下你的袖口。这个颜色我调了三次都不对。",
+   "Hold up your sleeve. I’ve mixed that color wrong three times.",
+   "啊，原来是旁边那片叶子反的光。",
+   "Oh. It’s light bouncing off that leaf."
+  ],
+  [
+   "游戏迷 · 爱吐槽",
+   "Gamer · sarcastic",
+   "如果这是游戏，现在应该弹出一个「今天不想上课」选项。",
+   "If this were a game, I’d get a skip-class button.",
+   "等等，原来真能选？",
+   "Wait, that’s actually an option?"
+  ],
+  [
+   "校报记者 · 好奇健谈",
+   "School paper · curious",
+   "采访一下。你今天第一件后悔的事是什么？",
+   "Quick interview. First regret of the day?",
+   "我的？空腹喝了两杯冰咖啡。这句不许登。",
+   "Mine? Two iced coffees on an empty stomach. Off the record."
+  ],
+  [
+   "转校生 · 警觉寡言",
+   "Transfer student · guarded",
+   "你记得出校门以后，第二个路口该往哪儿拐吗？",
+   "Past the school gate, which way at the second turn?",
+   "不用带路。……不过你要是顺路的话。",
+   "No need to show me. Unless you’re going that way."
+  ]
+ ],
+ "residentTraits": [
+  [
+   "把每朵花的花期记在纸袋上",
+   "tracks blooms on paper bags"
+  ],
+  [
+   "总给晚到的人多等十秒",
+   "waits ten seconds for latecomers"
+  ],
+  [
+   "在旧书里找前人的铅笔字",
+   "collects pencil notes in used books"
+  ],
+  [
+   "想为小镇发明一种新口味",
+   "invents local flavors"
+  ],
+  [
+   "收集没人认领的纽扣",
+   "keeps lost buttons"
+  ],
+  [
+   "最担心面团发不起来",
+   "worries about the dough rising"
+  ],
+  [
+   "走路也在数拍子",
+   "counts beats while walking"
+  ],
+  [
+   "想寄一张会说话的明信片",
+   "wants a talking postcard"
+  ],
+  [
+   "在练最后一百米",
+   "works on the last hundred meters"
+  ],
+  [
+   "习惯对着玻璃排练",
+   "practices in reflections"
+  ],
+  [
+   "偏爱阴天拍人像",
+   "likes cloudy portraits"
+  ],
+  [
+   "悄悄修好大家的装备",
+   "quietly fixes gear"
+  ]
+ ],
+ "residentsLines": [
+  [
+   "我压了一片枫叶，结果把购物单也压进去了。",
+   "I pressed a leaf. And my shopping list with it."
+  ],
+  [
+   "我知道谁总踩着最后一秒上车。放心，不点名。",
+   "I know who always catches the last bus. No names."
+  ],
+  [
+   "又有人拿收据当书签。这回买了三磅桃子。",
+   "Another receipt bookmark. Three pounds of peaches."
+  ],
+  [
+   "试过在牛奶里加一点枫糖吗？",
+   "A drop of maple syrup in milk. Tried it?"
+  ],
+  [
+   "这颗扣子，跟你的袖口挺配。",
+   "This button would match your cuff."
+  ],
+  [
+   "你闻闻，今天这炉是不是有点焦？",
+   "Smell that? Is this batch a bit dark?"
+  ],
+  [
+   "嘿，敲两下桌子。我来跟。",
+   "Tap twice. I’ll follow."
+  ],
+  [
+   "想家的时候，我就来这里听人聊天。",
+   "I listen to people here when I miss home."
+  ],
+  [
+   "最后一个弯道，腿好像不是自己的。",
+   "That last bend. Can’t feel my legs."
+  ],
+  [
+   "我刚才在背台词，没和你吵架。",
+   "Rehearsing. Not arguing with you."
+  ],
+  [
+   "阴天拍出来的笑容特别好看。",
+   "Smiles look lovely under clouds."
+  ],
+  [
+   "鞋带松了。先别走。",
+   "Shoelace. Hold still."
+  ]
+ ],
+ "collision": [
+  {
+   "id": 1,
+   "name": "School",
+   "x": 0,
+   "y": 0,
+   "width": 443,
+   "height": 182
+  },
+  {
+   "id": 2,
+   "name": "Hedge",
+   "x": 0,
+   "y": 181,
+   "width": 148,
+   "height": 43
+  },
+  {
+   "id": 3,
+   "name": "Lockers",
+   "x": 285,
+   "y": 180,
+   "width": 147,
+   "height": 42
+  },
+  {
+   "id": 4,
+   "name": "Court",
+   "x": 589,
+   "y": 0,
+   "width": 435,
+   "height": 218
+  },
+  {
+   "id": 5,
+   "name": "Bench",
+   "x": 611,
+   "y": 268,
+   "width": 100,
+   "height": 53
+  },
+  {
+   "id": 6,
+   "name": "Maple",
+   "x": 0,
+   "y": 328,
+   "width": 152,
+   "height": 248
+  },
+  {
+   "id": 7,
+   "name": "Table",
+   "x": 145,
+   "y": 463,
+   "width": 160,
+   "height": 74
+  },
+  {
+   "id": 8,
+   "name": "Soda",
+   "x": 660,
+   "y": 404,
+   "width": 139,
+   "height": 118
+  },
+  {
+   "id": 9,
+   "name": "Bulletin",
+   "x": 804,
+   "y": 383,
+   "width": 220,
+   "height": 139
+  },
+  {
+   "id": 10,
+   "name": "Flowers",
+   "x": 880,
+   "y": 335,
+   "width": 144,
+   "height": 55
+  }
+ ],
+ "hair": [
+  "#674035",
+  "#b7502b",
+  "#e7a84a",
+  "#383046",
+  "#765482",
+  "#ad5258",
+  "#c6bcca"
+ ],
+ "skin": [
+  "#ffdec0",
+  "#f6ba8f",
+  "#cb8259",
+  "#95513a",
+  "#673931"
+ ],
+ "coats": [
+  "#237d76",
+  "#ae354c",
+  "#476bbe",
+  "#ef9831",
+  "#855299",
+  "#394257"
+ ]
+}
